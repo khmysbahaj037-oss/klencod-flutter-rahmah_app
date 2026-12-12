@@ -1,0 +1,16 @@
+name: rahmah_app
+description: تطبيق رحمة الله وعظمته
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications: ^19.5.0
+  timezone: ^0.10.0
+
+flutter:
+  uses-material-design: true
